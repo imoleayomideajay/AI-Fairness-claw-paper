@@ -169,7 +169,7 @@ are in that location before compiling.
 If you use this framework or code, please cite:
 
 ```
-[Imoleayomide Ajayi] (2026). Extending Chamberlain's Law for AI Fairness:
+[Imoleayomide Ajayi, Nira Chamberlain] (2026). Extending Chamberlain's Law for AI Fairness:
 A Probabilistic Framework for Quantifying Structural Disparities in
 Algorithmic Decision-Making. [Journal Name].
 ```
