@@ -1,0 +1,11 @@
+Scenario,Quantity,Min,Max,Range,Range / |default|
+3,gamma_Female,-0.285,-0.208,0.077,0.333
+3,gamma_Minority,-0.728,-0.65,0.077,0.113
+3,gamma_Disabled,-0.39,-0.323,0.067,0.172
+3,delta_FxM,-0.717,-0.261,0.456,0.734
+3,log10_BF01,-22.823,-18.055,4.768,0.222
+6,gamma_Female,0.011,0.06,0.049,2.348
+6,gamma_Minority,-0.146,-0.065,0.081,0.599
+6,gamma_Disabled,0.059,0.071,0.012,0.203
+6,delta_FxM,0.077,0.248,0.171,0.788
+6,log10_BF01,0.963,6.724,5.761,1.744

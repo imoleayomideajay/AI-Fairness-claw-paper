@@ -1,0 +1,2 @@
+Dataset,N_full,weighted,sample,IAS_freq,IAS_post_mean,IAS_post_eti_lo,IAS_post_eti_hi,var_M,var_I,cov_term,IAS_on_var_total,cov_share_of_var_total
+"ACS Income > $50,000 (CA, 2018)",164382,False,employed only,0.025,0.025,0.0228,0.0273,3.3077,0.085,0.0853,0.0244,0.0245

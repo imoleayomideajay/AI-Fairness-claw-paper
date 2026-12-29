@@ -1,0 +1,2 @@
+loglik_null,loglik_full,LR_statistic,df,p_value,AIC_null,AIC_full,BIC_null,BIC_full,delta_BIC,log10_BF_BIC_approx,n,log10_BF01,BF01,log10_BF10,evidence,shapley_identity_share,ias_freq
+-11452.38,-11387.02,130.731,6,9.017284893522409e-26,22914.8,22796.0,22958.5,22892.2,66.3,14.39,46340,-21.552,2.8071772246381015e-22,21.552,decisive evidence against fairness (H1),0.0236,0.0223

@@ -1,0 +1,9 @@
+Variable,Mean,SD,Min,Max
+Education (z-scored),-0.0,1.0,-4.431,1.407
+Age (z-scored),0.0,1.0,-1.781,1.788
+Married,0.521,0.5,0.0,1.0
+Native born,0.678,0.467,0.0,1.0
+Female,0.474,0.499,0.0,1.0
+Minority,0.395,0.489,0.0,1.0
+Disabled,0.045,0.208,0.0,1.0
+Employed,0.947,0.225,0.0,1.0

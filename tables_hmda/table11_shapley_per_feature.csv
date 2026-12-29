@@ -1,0 +1,11 @@
+Feature,Block,Mean |Shapley|,Var(Shapley),Share of total
+DTI,merit,0.7924,0.9651,0.6178
+Log loan amount,merit,0.4639,0.3844,0.246
+CLTV,merit,0.3026,0.1687,0.108
+Black,identity,0.1249,0.0282,0.0181
+Log income,merit,0.058,0.0072,0.0046
+Age 62+,identity,0.0541,0.0063,0.004
+Black×Age 62+,identity,0.0106,0.0011,0.0007
+Female,identity,0.0316,0.001,0.0007
+Female×Black,identity,0.0073,0.0002,0.0001
+Female×Age 62+,identity,0.0021,0.0,0.0

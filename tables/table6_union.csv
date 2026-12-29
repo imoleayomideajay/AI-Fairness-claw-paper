@@ -1,0 +1,6 @@
+Union,O_U,E_U,G_U
+S1∪S2 (Female or Minority),601.0,679.1,-78.1
+S1∪S3 (Female or Disabled),528.0,588.5,-60.5
+S2∪S3 (Minority or Disabled),295.0,403.8,-108.8
+S1∪S2∪S3 (Any protected),652.0,731.5,-79.5
+Naïve sum (no IE),776.0,959.6,-183.6

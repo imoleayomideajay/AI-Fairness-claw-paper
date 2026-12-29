@@ -1,0 +1,11 @@
+Scenario,Prior,sd_gamma,sd_delta,gamma_Female,gamma_Minority,gamma_Disabled,delta_FxM,post_sd_Minority,log10_BF01,evidence,P(gamma_Minority<0)
+3,very tight,0.25,0.125,-0.2849,-0.7202,-0.3231,-0.2607,0.1027,-22.099,decisive evidence against fairness (H1),1.0
+3,tight,0.5,0.25,-0.2648,-0.7277,-0.3791,-0.4549,0.1235,-22.823,decisive evidence against fairness (H1),1.0
+3,default,1.0,0.5,-0.2314,-0.6858,-0.3902,-0.6214,0.1355,-21.467,decisive evidence against fairness (H1),1.0
+3,wide,2.0,1.0,-0.2152,-0.6591,-0.3727,-0.6826,0.1382,-20.532,decisive evidence against fairness (H1),1.0
+3,very wide,4.0,2.0,-0.2079,-0.6503,-0.3779,-0.7168,0.1383,-18.055,decisive evidence against fairness (H1),1.0
+6,very tight,0.25,0.125,0.0603,-0.0654,0.0653,0.0773,0.0997,0.963,substantial evidence for fairness (H0),0.7428
+6,tight,0.5,0.25,0.0407,-0.1062,0.0711,0.1629,0.1226,1.916,strong evidence for fairness (H0),0.8085
+6,default,1.0,0.5,0.021,-0.1347,0.0595,0.217,0.1293,3.304,decisive evidence for fairness (H0),0.8452
+6,wide,2.0,1.0,0.0125,-0.1461,0.059,0.244,0.1356,4.904,decisive evidence for fairness (H0),0.869
+6,very wide,4.0,2.0,0.011,-0.1441,0.0611,0.2482,0.1371,6.724,decisive evidence for fairness (H0),0.8598

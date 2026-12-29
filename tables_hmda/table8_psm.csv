@@ -1,0 +1,4 @@
+group,n_matched,matched_rate_pct,att,se,p_value,max_abs_smd_after
+Female,18250,100.0,0.0037,0.0029,0.204062,0.0199
+Black,7673,100.0,-0.0366,0.0051,0.0,0.0443
+Age 62+,6219,100.0,0.0211,0.0052,4.9e-05,0.0224

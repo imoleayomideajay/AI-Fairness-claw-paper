@@ -1,0 +1,4 @@
+Group,n,Rate (group),Rate (rest),Statistical parity diff,Disparate impact ratio,Passes 4/5 rule,TPR gap,FPR gap
+Female,18250,0.9007,0.9203,-0.0195,0.9788,True,,
+Black,7676,0.8303,0.9289,-0.0987,0.8938,True,,
+Age 62+,6220,0.9162,0.912,0.0042,1.0047,True,,

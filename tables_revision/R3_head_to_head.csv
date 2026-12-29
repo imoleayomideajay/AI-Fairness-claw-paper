@@ -1,0 +1,10 @@
+Scenario,Group,Statistical parity,Expected-outcome Δ,PSM (ATT),PSM max |SMD|
+Marginal,Female,-0.0546,-0.0219,-0.0693,0.0461
+Marginal,Minority,-0.122,-0.0817,-0.1232,0.0255
+Marginal,Disabled,-0.0829,-0.0626,-0.0894,0.0276
+Intersectional,Female,-0.0868,-0.0386,-0.1015,0.0461
+Intersectional,Minority,-0.176,-0.1207,-0.1772,0.0255
+Intersectional,Disabled,-0.0901,-0.0696,-0.0894,0.0276
+Error-rate,Female,-0.0298,-0.0088,-0.0385,0.0461
+Error-rate,Minority,-0.1223,-0.0817,-0.1268,0.0255
+Error-rate,Disabled,-0.0423,-0.0268,-0.0623,0.0276

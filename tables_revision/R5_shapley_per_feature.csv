@@ -1,0 +1,31 @@
+Scenario,Feature,Block,Mean |Shapley|,Var(Shapley),Share of total
+Marginal,Education,merit,0.5485,0.4686,0.3811
+Marginal,Test score,merit,0.4224,0.2809,0.2285
+Marginal,Experience,merit,0.385,0.232,0.1887
+Marginal,Interview,merit,0.2813,0.1245,0.1013
+Marginal,Minority,identity,0.271,0.0903,0.0735
+Marginal,Disabled,identity,0.0905,0.019,0.0154
+Marginal,Female,identity,0.114,0.013,0.0106
+Marginal,Female×Minority,identity,0.0186,0.0007,0.0006
+Marginal,Minority×Disabled,identity,0.0085,0.0005,0.0004
+Marginal,Female×Disabled,identity,0.0014,0.0,0.0
+Intersectional,Education,merit,0.5383,0.4513,0.3439
+Intersectional,Test score,merit,0.4265,0.2864,0.2183
+Intersectional,Experience,merit,0.4227,0.2797,0.2132
+Intersectional,Interview,merit,0.2767,0.1205,0.0918
+Intersectional,Minority,identity,0.2632,0.0852,0.0649
+Intersectional,Female×Minority,identity,0.1741,0.0618,0.0471
+Intersectional,Disabled,identity,0.0807,0.0151,0.0115
+Intersectional,Female,identity,0.1046,0.011,0.0084
+Intersectional,Female×Disabled,identity,0.0137,0.0009,0.0007
+Intersectional,Minority×Disabled,identity,0.0062,0.0003,0.0002
+Confounded (no bias),Education,merit,0.5783,0.5144,0.437
+Confounded (no bias),Test score,merit,0.4535,0.3239,0.2751
+Confounded (no bias),Experience,merit,0.3699,0.2142,0.182
+Confounded (no bias),Interview,merit,0.2656,0.111,0.0943
+Confounded (no bias),Female×Minority,identity,0.0615,0.0077,0.0066
+Confounded (no bias),Minority,identity,0.06,0.0044,0.0038
+Confounded (no bias),Female×Disabled,identity,0.013,0.0008,0.0007
+Confounded (no bias),Disabled,identity,0.013,0.0004,0.0003
+Confounded (no bias),Minority×Disabled,identity,0.0069,0.0004,0.0003
+Confounded (no bias),Female,identity,0.0049,0.0,0.0

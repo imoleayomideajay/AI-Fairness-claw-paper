@@ -1,0 +1,6 @@
+Method,Flags disparity (%),Nominal rate (%),Mean estimated gap,True gap,Datasets
+Four-fifths rule,73.0,,-0.1056,0.0,300
+Statistical parity |diff|>0.05,99.7,,-0.1056,0.0,300
+PSM p<0.05,10.0,5.0,0.0029,0.0,300
+Expected-outcome G* FDR p<0.05,0.3,5.0,0.0007,0.0,300
+LRT p<0.05,4.3,5.0,,0.0,300

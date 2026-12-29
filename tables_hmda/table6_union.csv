@@ -1,0 +1,6 @@
+Union,O_U,E_U,G_U
+S1∪S2 (Female or Black),19391.0,19503.1,-112.1
+S1∪S3 (Female or Age 62+),19595.0,19553.1,41.9
+S2∪S3 (Black or Age 62+),11129.0,11300.8,-171.8
+S1∪S2∪S3 (Any protected),22147.0,22227.8,-80.8
+Naïve sum (no IE),28510.0,28701.9,-191.9

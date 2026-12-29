@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Auditing Structural Disparity in Algorithmic Decision Systems: reproduction package"
+authors:
+  - family-names: Ajayi
+    given-names: Imoleayomide Mercy
+    affiliation: "Department of Mathematical Sciences, Loughborough University"
+    orcid: "https://orcid.org/0009-0001-5956-9969"
+  - family-names: Chamberlain
+    given-names: Nira
+    affiliation: "Department of Mathematical Sciences, Loughborough University"
+    orcid: "https://orcid.org/0009-0002-5546-9255"
+license: MIT
+repository-code: "https://github.com/imoleayomideajay/AI-Fairness-claw-paper"
+preferred-citation:
+  type: article
+  title: "Auditing Structural Disparity in Algorithmic Decision Systems: A Critical Review and Unified Probabilistic Framework"
+  authors:
+    - family-names: Ajayi
+      given-names: Imoleayomide Mercy
+    - family-names: Chamberlain
+      given-names: Nira
+  journal: "WIREs Data Mining and Knowledge Discovery"
+  status: in-press

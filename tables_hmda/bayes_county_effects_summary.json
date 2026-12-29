@@ -1,0 +1,24 @@
+{
+ "baseline_rhat_max": 1.0049697693880024,
+ "tau_mean": 0.5737395191457306,
+ "tau_hdi": [
+  0.4764202978165174,
+  0.6657336058362366
+ ],
+ "icc_latent_mean": 0.09133240012930324,
+ "structural_rhat_max": 1.0047169346531406,
+ "gamma_black_mean": -0.5198004788311354,
+ "gamma_black_hdi": [
+  -0.6480563139835226,
+  -0.39908800643482983
+ ],
+ "OR_black": 0.5946391792391705,
+ "P_gamma_black_lt0": 1.0,
+ "log10BF01_black_normalapprox": -13.286518274622543,
+ "delta_black_age_mean": -0.22753771598186281,
+ "delta_black_age_hdi": [
+  -0.4712685882148596,
+  -0.009090155514707045
+ ],
+ "P_delta_black_age_lt0": 0.97475
+}
